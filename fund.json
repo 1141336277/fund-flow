@@ -1,17 +1,549 @@
 {
-  "updated": "2026-12-24T14:37:02.277Z",
+  "updated": "2026-12-25T03:55:37.410Z",
   "overview": {
-    "totalSectorIn": 0,
+    "totalSectorIn": 12617697690,
     "totalSectorOut": 0,
-    "netFlow": 0,
-    "sectorCount": 0,
-    "inflowSectorCount": 0
+    "netFlow": 12617697690,
+    "sectorCount": 30,
+    "inflowSectorCount": 30
   },
   "marketFlow": null,
   "northBound": null,
-  "sectors": [],
-  "concepts": [],
+  "sectors": [
+    {
+      "code": "BK1448",
+      "name": "横向通用软件",
+      "price": 6503.21,
+      "change": 2.39,
+      "changeAmount": 151.58,
+      "mainNetIn": 1245349984,
+      "mainNetInRatio": 6.49,
+      "superLargeNetIn": 1394476896,
+      "superLargeNetInRatio": 7.26,
+      "largeNetIn": -149126912,
+      "mediumNetIn": -471202048
+    },
+    {
+      "code": "BK0737",
+      "name": "软件开发",
+      "price": 974.76,
+      "change": -0.46,
+      "changeAmount": -4.5,
+      "mainNetIn": 1134499712,
+      "mainNetInRatio": 3.21,
+      "superLargeNetIn": 1473225088,
+      "superLargeNetInRatio": 4.17,
+      "largeNetIn": -338725376,
+      "mediumNetIn": -381688064
+    },
+    {
+      "code": "BK1626",
+      "name": "稀土",
+      "price": 7613.15,
+      "change": 6,
+      "changeAmount": 430.74,
+      "mainNetIn": 1104097568,
+      "mainNetInRatio": 14.95,
+      "superLargeNetIn": 1088984928,
+      "superLargeNetInRatio": 14.74,
+      "largeNetIn": 15112640,
+      "mediumNetIn": -545315008
+    },
+    {
+      "code": "BK1027",
+      "name": "小金属",
+      "price": 2843.18,
+      "change": 0.6,
+      "changeAmount": 17.03,
+      "mainNetIn": 967370624,
+      "mainNetInRatio": 6.96,
+      "superLargeNetIn": 1035191744,
+      "superLargeNetInRatio": 7.45,
+      "largeNetIn": -67821120,
+      "mediumNetIn": -490241584
+    },
+    {
+      "code": "BK1203",
+      "name": "非银金融",
+      "price": 2135.34,
+      "change": 0.75,
+      "changeAmount": 15.91,
+      "mainNetIn": 885383440,
+      "mainNetInRatio": 5.02,
+      "superLargeNetIn": 811366416,
+      "superLargeNetInRatio": 4.6,
+      "largeNetIn": 74017024,
+      "mediumNetIn": -476344576
+    },
+    {
+      "code": "BK1033",
+      "name": "电池",
+      "price": 1065.48,
+      "change": 1.42,
+      "changeAmount": 14.94,
+      "mainNetIn": 704367376,
+      "mainNetInRatio": 2.86,
+      "superLargeNetIn": 245034000,
+      "superLargeNetInRatio": 0.99,
+      "largeNetIn": 459333376,
+      "mediumNetIn": 262092800
+    },
+    {
+      "code": "BK1302",
+      "name": "电池化学品",
+      "price": 8278.96,
+      "change": 2.12,
+      "changeAmount": 172.02,
+      "mainNetIn": 568723264,
+      "mainNetInRatio": 6.64,
+      "superLargeNetIn": 385980144,
+      "superLargeNetInRatio": 4.51,
+      "largeNetIn": 182743120,
+      "mediumNetIn": -65582256
+    },
+    {
+      "code": "BK1366",
+      "name": "证券Ⅲ",
+      "price": 122139.92,
+      "change": 0.73,
+      "changeAmount": 884.72,
+      "mainNetIn": 527576912,
+      "mainNetInRatio": 4.78,
+      "superLargeNetIn": 449875712,
+      "superLargeNetInRatio": 4.07,
+      "largeNetIn": 77701200,
+      "mediumNetIn": -302471056
+    },
+    {
+      "code": "BK0473",
+      "name": "证券Ⅱ",
+      "price": 122139.92,
+      "change": 0.73,
+      "changeAmount": 884.72,
+      "mainNetIn": 527576912,
+      "mainNetInRatio": 4.78,
+      "superLargeNetIn": 449875712,
+      "superLargeNetInRatio": 4.07,
+      "largeNetIn": 77701200,
+      "mediumNetIn": -302471056
+    },
+    {
+      "code": "BK1618",
+      "name": "磁性材料",
+      "price": 4863.75,
+      "change": 1.23,
+      "changeAmount": 59.24,
+      "mainNetIn": 358688544,
+      "mainNetInRatio": 5.19,
+      "superLargeNetIn": 444003616,
+      "superLargeNetInRatio": 6.42,
+      "largeNetIn": -85315072,
+      "mediumNetIn": -111438064
+    },
+    {
+      "code": "BK1386",
+      "name": "军工电子Ⅲ",
+      "price": 5034.91,
+      "change": -1.36,
+      "changeAmount": -69.48,
+      "mainNetIn": 358246304,
+      "mainNetInRatio": 3.78,
+      "superLargeNetIn": 258389136,
+      "superLargeNetInRatio": 2.72,
+      "largeNetIn": 99857168,
+      "mediumNetIn": 107086688
+    },
+    {
+      "code": "BK1233",
+      "name": "军工电子Ⅱ",
+      "price": 5034.91,
+      "change": -1.36,
+      "changeAmount": -69.48,
+      "mainNetIn": 358246304,
+      "mainNetInRatio": 3.78,
+      "superLargeNetIn": 258389136,
+      "superLargeNetInRatio": 2.72,
+      "largeNetIn": 99857168,
+      "mediumNetIn": 107086688
+    },
+    {
+      "code": "BK0478",
+      "name": "有色金属",
+      "price": 20532.95,
+      "change": -0.89,
+      "changeAmount": -183.66,
+      "mainNetIn": 345969504,
+      "mainNetInRatio": 0.96,
+      "superLargeNetIn": 958543712,
+      "superLargeNetInRatio": 2.67,
+      "largeNetIn": -612574208,
+      "mediumNetIn": -538823424
+    },
+    {
+      "code": "BK1288",
+      "name": "金属新材料",
+      "price": 4471.43,
+      "change": -0.55,
+      "changeAmount": -24.84,
+      "mainNetIn": 324498544,
+      "mainNetInRatio": 3.87,
+      "superLargeNetIn": 420831856,
+      "superLargeNetInRatio": 5.01,
+      "largeNetIn": -96333312,
+      "mediumNetIn": -91771472
+    },
+    {
+      "code": "BK0738",
+      "name": "多元金融",
+      "price": 504.06,
+      "change": 0.56,
+      "changeAmount": 2.8,
+      "mainNetIn": 309154089,
+      "mainNetInRatio": 11.22,
+      "superLargeNetIn": 291289465,
+      "superLargeNetInRatio": 10.57,
+      "largeNetIn": 17864624,
+      "mediumNetIn": -130429296
+    },
+    {
+      "code": "BK1563",
+      "name": "自然景区",
+      "price": 2714.17,
+      "change": -1,
+      "changeAmount": -27.32,
+      "mainNetIn": 278090720,
+      "mainNetInRatio": 10.21,
+      "superLargeNetIn": 431037072,
+      "superLargeNetInRatio": 15.82,
+      "largeNetIn": -152946352,
+      "mediumNetIn": -169177760
+    },
+    {
+      "code": "BK1359",
+      "name": "金融控股",
+      "price": 1829.44,
+      "change": 2.06,
+      "changeAmount": 36.92,
+      "mainNetIn": 271785253,
+      "mainNetInRatio": 20.02,
+      "superLargeNetIn": 280086837,
+      "superLargeNetInRatio": 20.63,
+      "largeNetIn": -8301584,
+      "mediumNetIn": -121718800
+    },
+    {
+      "code": "BK1491",
+      "name": "端到端供应链服务",
+      "price": 1411.32,
+      "change": -2.27,
+      "changeAmount": -32.73,
+      "mainNetIn": 223853416,
+      "mainNetInRatio": 19.63,
+      "superLargeNetIn": 246752517,
+      "superLargeNetInRatio": 21.64,
+      "largeNetIn": -22899101,
+      "mediumNetIn": -123169120
+    },
+    {
+      "code": "BK1251",
+      "name": "个护用品",
+      "price": 584.84,
+      "change": -1.85,
+      "changeAmount": -11.04,
+      "mainNetIn": 223846958,
+      "mainNetInRatio": 27.77,
+      "superLargeNetIn": 17246697,
+      "superLargeNetInRatio": 2.14,
+      "largeNetIn": 206600261,
+      "mediumNetIn": 36001758
+    },
+    {
+      "code": "BK1495",
+      "name": "生活用纸",
+      "price": 1108,
+      "change": -1.83,
+      "changeAmount": -20.67,
+      "mainNetIn": 222735181,
+      "mainNetInRatio": 30.9,
+      "superLargeNetIn": 17514588,
+      "superLargeNetInRatio": 2.43,
+      "largeNetIn": 205220593,
+      "mediumNetIn": 32408772
+    },
+    {
+      "code": "BK1611",
+      "name": "国有大型银行Ⅲ",
+      "price": 3788.04,
+      "change": 1.75,
+      "changeAmount": 65.01,
+      "mainNetIn": 207659520,
+      "mainNetInRatio": 2.93,
+      "superLargeNetIn": -124393728,
+      "superLargeNetInRatio": -1.75,
+      "largeNetIn": 332053248,
+      "mediumNetIn": -290894400
+    },
+    {
+      "code": "BK1304",
+      "name": "锂电专用设备",
+      "price": 18125.86,
+      "change": 2.21,
+      "changeAmount": 392.12,
+      "mainNetIn": 196942737,
+      "mainNetInRatio": 6.24,
+      "superLargeNetIn": 84313617,
+      "superLargeNetInRatio": 2.67,
+      "largeNetIn": 112629120,
+      "mediumNetIn": 26808560
+    },
+    {
+      "code": "BK1272",
+      "name": "旅游及景区",
+      "price": 2579.6,
+      "change": -1.84,
+      "changeAmount": -48.41,
+      "mainNetIn": 196768080,
+      "mainNetInRatio": 5.26,
+      "superLargeNetIn": 406480576,
+      "superLargeNetInRatio": 10.87,
+      "largeNetIn": -209712496,
+      "mediumNetIn": -162489856
+    },
+    {
+      "code": "BK1395",
+      "name": "机床工具",
+      "price": 1802.74,
+      "change": -1.1,
+      "changeAmount": -20.02,
+      "mainNetIn": 187828752,
+      "mainNetInRatio": 2.78,
+      "superLargeNetIn": 295140192,
+      "superLargeNetInRatio": 4.37,
+      "largeNetIn": -107311440,
+      "mediumNetIn": -84306960
+    },
+    {
+      "code": "BK0422",
+      "name": "物流",
+      "price": 6182.27,
+      "change": -1.31,
+      "changeAmount": -81.9,
+      "mainNetIn": 185335915,
+      "mainNetInRatio": 7.17,
+      "superLargeNetIn": 221610315,
+      "superLargeNetInRatio": 8.57,
+      "largeNetIn": -36274400,
+      "mediumNetIn": -157713536
+    },
+    {
+      "code": "BK1581",
+      "name": "预加工食品",
+      "price": 5771.22,
+      "change": -0.73,
+      "changeAmount": -42.7,
+      "mainNetIn": 158865754,
+      "mainNetInRatio": 20.99,
+      "superLargeNetIn": 133990504,
+      "superLargeNetInRatio": 17.71,
+      "largeNetIn": 24875250,
+      "mediumNetIn": -62061539
+    },
+    {
+      "code": "BK1207",
+      "name": "计算机",
+      "price": 6960.38,
+      "change": -1.43,
+      "changeAmount": -100.91,
+      "mainNetIn": 149743360,
+      "mainNetInRatio": 0.17,
+      "superLargeNetIn": 1526050560,
+      "superLargeNetInRatio": 1.75,
+      "largeNetIn": -1376307200,
+      "mediumNetIn": -583751680
+    },
+    {
+      "code": "BK1306",
+      "name": "蓄电池及其他电池",
+      "price": 1945.6,
+      "change": 1.68,
+      "changeAmount": 32.24,
+      "mainNetIn": 149656450,
+      "mainNetInRatio": 8.42,
+      "superLargeNetIn": 77924594,
+      "superLargeNetInRatio": 4.38,
+      "largeNetIn": 71731856,
+      "mediumNetIn": 10106000
+    },
+    {
+      "code": "BK1035",
+      "name": "美容护理",
+      "price": 759.35,
+      "change": -2.02,
+      "changeAmount": -15.64,
+      "mainNetIn": 135836559,
+      "mainNetInRatio": 7.98,
+      "superLargeNetIn": -5972945,
+      "superLargeNetInRatio": -0.35,
+      "largeNetIn": 141809504,
+      "mediumNetIn": 67840384
+    },
+    {
+      "code": "BK1477",
+      "name": "其他专业工程",
+      "price": 2552.92,
+      "change": -1.03,
+      "changeAmount": -26.68,
+      "mainNetIn": 108999954,
+      "mainNetInRatio": 11.15,
+      "superLargeNetIn": 143940505,
+      "superLargeNetInRatio": 14.73,
+      "largeNetIn": -34940551,
+      "mediumNetIn": -73286035
+    }
+  ],
+  "concepts": [
+    {
+      "code": "BK0578",
+      "name": "稀土永磁",
+      "change": 1.88,
+      "mainNetIn": 1500067792,
+      "mainNetInRatio": 7.34
+    },
+    {
+      "code": "BK1071",
+      "name": "跨境支付",
+      "change": 0.5,
+      "mainNetIn": 1212414976,
+      "mainNetInRatio": 3.3
+    },
+    {
+      "code": "BK1047",
+      "name": "数据安全",
+      "change": 0.77,
+      "mainNetIn": 1188099472,
+      "mainNetInRatio": 3.51
+    },
+    {
+      "code": "BK0897",
+      "name": "IPv6",
+      "change": 1.32,
+      "mainNetIn": 1044758192,
+      "mainNetInRatio": 7.35
+    },
+    {
+      "code": "BK0695",
+      "name": "小金属概念",
+      "change": -0.23,
+      "mainNetIn": 1010817616,
+      "mainNetInRatio": 2.97
+    },
+    {
+      "code": "BK1781",
+      "name": "华为鲲鹏",
+      "change": -0.64,
+      "mainNetIn": 1008069120,
+      "mainNetInRatio": 1.86
+    },
+    {
+      "code": "BK1135",
+      "name": "数据要素",
+      "change": -1.6,
+      "mainNetIn": 955077632,
+      "mainNetInRatio": 2.04
+    },
+    {
+      "code": "BK0885",
+      "name": "VPN",
+      "change": 1.04,
+      "mainNetIn": 926451968,
+      "mainNetInRatio": 6.62
+    },
+    {
+      "code": "BK1075",
+      "name": "电子身份证",
+      "change": 0.39,
+      "mainNetIn": 889509008,
+      "mainNetInRatio": 5.75
+    },
+    {
+      "code": "BK0604",
+      "name": "参股保险",
+      "change": -0.81,
+      "mainNetIn": 716225968,
+      "mainNetInRatio": 4.97
+    },
+    {
+      "code": "BK0711",
+      "name": "券商概念",
+      "change": 0.76,
+      "mainNetIn": 564118576,
+      "mainNetInRatio": 4.24
+    },
+    {
+      "code": "BK0953",
+      "name": "鸿蒙概念",
+      "change": -1.69,
+      "mainNetIn": 522470848,
+      "mainNetInRatio": 1.29
+    },
+    {
+      "code": "BK0883",
+      "name": "数字货币",
+      "change": -0.01,
+      "mainNetIn": 521643520,
+      "mainNetInRatio": 1.4
+    },
+    {
+      "code": "BK0524",
+      "name": "期货概念",
+      "change": 0.13,
+      "mainNetIn": 471432528,
+      "mainNetInRatio": 5.55
+    },
+    {
+      "code": "BK0696",
+      "name": "国产软件",
+      "change": -1.4,
+      "mainNetIn": 439693568,
+      "mainNetInRatio": 0.71
+    },
+    {
+      "code": "BK1129",
+      "name": "数字水印",
+      "change": -0.87,
+      "mainNetIn": 381853616,
+      "mainNetInRatio": 2.9
+    },
+    {
+      "code": "BK0710",
+      "name": "量子科技",
+      "change": -0.61,
+      "mainNetIn": 354635008,
+      "mainNetInRatio": 0.83
+    },
+    {
+      "code": "BK0637",
+      "name": "互联网金融",
+      "change": -0.28,
+      "mainNetIn": 346798592,
+      "mainNetInRatio": 0.6
+    },
+    {
+      "code": "BK1714",
+      "name": "金融地产风格",
+      "change": 0.64,
+      "mainNetIn": 336184064,
+      "mainNetInRatio": 0.97
+    },
+    {
+      "code": "BK0995",
+      "name": "华为昇腾",
+      "change": -1.7,
+      "mainNetIn": 279035616,
+      "mainNetInRatio": 0.75
+    }
+  ],
   "stockInTop": [],
   "stockOutTop": [],
-  "summary": ""
+  "summary": "【资金涌入最多板块】\n1. 横向通用软件：主力净流入 12.45 亿\n2. 软件开发：主力净流入 11.34 亿\n3. 稀土：主力净流入 11.04 亿\n4. 小金属：主力净流入 9.67 亿\n5. 非银金融：主力净流入 8.85 亿"
 }
